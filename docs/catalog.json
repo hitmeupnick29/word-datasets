@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "baseUrl": "https://hitmeupnick29.github.io/word-datasets/data/",
+  "sections": [
+    {
+      "id": "english",
+      "language": "en",
+      "label": "英語単語帳",
+      "groups": [
+        {
+          "id": "toeic",
+          "label": "TOEIC600点頻出単語",
+          "onboarding": true,
+          "onboardingLabel": "TOEIC",
+          "datasets": [
+            {
+              "id": "toeic_1",
+              "label": "TOEIC600点頻出単語1",
+              "file": "toeic_vocab_block1.csv"
+            },
+            {
+              "id": "toeic_2",
+              "label": "TOEIC600点頻出単語2",
+              "file": "toeic_vocab_block2.csv"
+            },
+            {
+              "id": "toeic_3",
+              "label": "TOEIC600点頻出単語3",
+              "file": "toeic_vocab_block3.csv"
+            },
+            {
+              "id": "toeic_4",
+              "label": "TOEIC600点頻出単語4",
+              "file": "toeic_vocab_block4.csv"
+            },
+            {
+              "id": "toeic_5",
+              "label": "TOEIC600点頻出単語5",
+              "file": "toeic_vocab_block5.csv"
+            }
+          ]
+        },
+        {
+          "id": "ielts",
+          "label": "IELTS単語帳",
+          "onboarding": true,
+          "onboardingLabel": "IELTS",
+          "datasets": [
+            {
+              "id": "ielts_1",
+              "label": "IELTS 単語 1",
+              "file": "Vocabulary_IELTS_1.csv"
+            },
+            {
+              "id": "ielts_2",
+              "label": "IELTS 単語 2",
+              "file": "Vocabulary_IELTS_2.csv"
+            },
+            {
+              "id": "ielts_3",
+              "label": "IELTS 単語 3",
+              "file": "Vocabulary_IELTS_3.csv"
+            },
+            {
+              "id": "ielts_4",
+              "label": "IELTS 単語 4",
+              "file": "Vocabulary_IELTS_4.csv"
+            },
+            {
+              "id": "ielts_5",
+              "label": "IELTS 単語 5",
+              "file": "Vocabulary_IELTS_5.csv"
+            },
+            {
+              "id": "ielts_6",
+              "label": "IELTS 単語 6",
+              "file": "Vocabulary_IELTS_6.csv"
+            },
+            {
+              "id": "ielts_7",
+              "label": "IELTS 単語 7",
+              "file": "Vocabulary_IELTS_7.csv"
+            },
+            {
+              "id": "ielts_8",
+              "label": "IELTS 単語 8",
+              "file": "Vocabulary_IELTS_8.csv"
+            },
+            {
+              "id": "ielts_9",
+              "label": "IELTS 単語 9",
+              "file": "Vocabulary_IELTS_9.csv"
+            },
+            {
+              "id": "ielts_10",
+              "label": "IELTS 単語 10",
+              "file": "Vocabulary_IELTS_10.csv"
+            },
+            {
+              "id": "ielts_11",
+              "label": "IELTS 単語 11",
+              "file": "Vocabulary_IELTS_11.csv"
+            },
+            {
+              "id": "ielts_12",
+              "label": "IELTS 単語 12",
+              "file": "Vocabulary_IELTS_12.csv"
+            },
+            {
+              "id": "ielts_13",
+              "label": "IELTS 単語 13",
+              "file": "Vocabulary_IELTS_13.csv"
+            }
+          ]
+        },
+        {
+          "id": "self_talk_phrases",
+          "label": "独り言フレーズ100",
+          "datasets": [
+            {
+              "id": "self_talk_phrases",
+              "label": "独り言フレーズ100",
+              "file": "Self_talk_phrases.csv"
+            }
+          ]
+        },
+        {
+          "id": "useful_phrases_study_abroad",
+          "label": "留学で使えるフレーズ100",
+          "datasets": [
+            {
+              "id": "useful_phrases_study_abroad",
+              "label": "留学で使えるフレーズ100",
+              "file": "Useful_phrases_for_studying_abroad.csv"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "korean",
+      "language": "ko",
+      "label": "韓国語単語帳",
+      "groups": [
+        {
+          "id": "topik",
+          "label": "TOPIK頻出単語",
+          "onboarding": true,
+          "onboardingLabel": "TOPIK",
+          "datasets": [
+            {
+              "id": "topik_1",
+              "label": "TOPIK頻出単語1",
+              "file": "topik_words_block1.csv"
+            },
+            {
+              "id": "topik_2",
+              "label": "TOPIK頻出単語2",
+              "file": "topik_words_block2.csv"
+            },
+            {
+              "id": "topik_3",
+              "label": "TOPIK頻出単語3",
+              "file": "topik_words_block3.csv"
+            },
+            {
+              "id": "topik_4",
+              "label": "TOPIK頻出単語4",
+              "file": "topik_words_block4.csv"
+            },
+            {
+              "id": "topik_5",
+              "label": "TOPIK頻出単語5",
+              "file": "topik_words_block5.csv"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
