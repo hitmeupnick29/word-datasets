@@ -37,11 +37,6 @@
               "id": "toeic_5",
               "label": "TOEIC600点頻出単語5",
               "file": "toeic_vocab_block5.csv"
-            },
-            {
-              "id": "toeic_6",
-              "label": "TOEIC600点頻出単語6",
-              "file": "toeic_vocab_block5.csv"
             }
           ]
         },
